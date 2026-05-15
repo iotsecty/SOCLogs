@@ -1,0 +1,204 @@
+{
+  "transports": [
+    {
+      "id": "321be4e5-b10d-480b-8c21-e523b3201734",
+      "name": "本地UDP 514",
+      "protocol": "udp",
+      "host": "127.0.0.1",
+      "port": 514,
+      "timeout": 10,
+      "buffer_size": 4096,
+      "enabled": true
+    },
+    {
+      "id": "2393845c-cf20-4cc8-a804-4364eecfd403",
+      "name": "本地TCP 514",
+      "protocol": "tcp",
+      "host": "127.0.0.1",
+      "port": 514,
+      "timeout": 10,
+      "buffer_size": 4096,
+      "enabled": true
+    },
+    {
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "name": "本地UDP 5140",
+      "protocol": "udp",
+      "host": "127.0.0.1",
+      "port": 5140,
+      "timeout": 10,
+      "buffer_size": 4096,
+      "enabled": true
+    },
+    {
+      "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "name": "本地TCP 5140",
+      "protocol": "tcp",
+      "host": "127.0.0.1",
+      "port": 5140,
+      "timeout": 10,
+      "buffer_size": 4096,
+      "enabled": true
+    },
+    {
+      "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "name": "本地UDP 1514",
+      "protocol": "udp",
+      "host": "127.0.0.1",
+      "port": 1514,
+      "timeout": 10,
+      "buffer_size": 4096,
+      "enabled": true
+    },
+    {
+      "id": "d4e5f6a7-b8c9-0123-defa-234567890123",
+      "name": "本地TCP 1514",
+      "protocol": "tcp",
+      "host": "127.0.0.1",
+      "port": 1514,
+      "timeout": 10,
+      "buffer_size": 4096,
+      "enabled": true
+    },
+    {
+      "id": "e5f6a7b8-c9d0-1234-efab-345678901234",
+      "name": "SIEM服务器 UDP",
+      "protocol": "udp",
+      "host": "192.168.1.100",
+      "port": 514,
+      "timeout": 10,
+      "buffer_size": 8192,
+      "enabled": true
+    },
+    {
+      "id": "f6a7b8c9-d0e1-2345-fabc-456789012345",
+      "name": "SIEM服务器 TCP",
+      "protocol": "tcp",
+      "host": "192.168.1.100",
+      "port": 6514,
+      "timeout": 15,
+      "buffer_size": 8192,
+      "enabled": true
+    },
+    {
+      "id": "a7b8c9d0-e1f2-3456-abcd-567890123456",
+      "name": "日志采集器 UDP",
+      "protocol": "udp",
+      "host": "10.0.0.50",
+      "port": 514,
+      "timeout": 10,
+      "buffer_size": 4096,
+      "enabled": true
+    },
+    {
+      "id": "b8c9d0e1-f2a3-4567-bcde-678901234567",
+      "name": "日志采集器 TCP",
+      "protocol": "tcp",
+      "host": "10.0.0.50",
+      "port": 514,
+      "timeout": 10,
+      "buffer_size": 4096,
+      "enabled": true
+    },
+    {
+      "id": "c9d0e1f2-a3b4-5678-cdef-789012345678",
+      "name": "ELK Logstash TCP",
+      "protocol": "tcp",
+      "host": "192.168.1.200",
+      "port": 5000,
+      "timeout": 15,
+      "buffer_size": 16384,
+      "enabled": true
+    },
+    {
+      "id": "d0e1f2a3-b4c5-6789-def0-890123456789",
+      "name": "ELK Logstash UDP",
+      "protocol": "udp",
+      "host": "192.168.1.200",
+      "port": 5000,
+      "timeout": 10,
+      "buffer_size": 16384,
+      "enabled": true
+    },
+    {
+      "id": "e1f2a3b4-c5d6-7890-ef01-901234567890",
+      "name": "Splunk TCP",
+      "protocol": "tcp",
+      "host": "192.168.1.150",
+      "port": 9997,
+      "timeout": 15,
+      "buffer_size": 16384,
+      "enabled": true
+    },
+    {
+      "id": "f2a3b4c5-d6e7-8901-f012-012345678901",
+      "name": "Splunk UDP",
+      "protocol": "udp",
+      "host": "192.168.1.150",
+      "port": 514,
+      "timeout": 10,
+      "buffer_size": 16384,
+      "enabled": true
+    },
+    {
+      "id": "a3b4c5d6-e7f8-9012-0123-123456789012",
+      "name": "Graylog TCP",
+      "protocol": "tcp",
+      "host": "192.168.1.180",
+      "port": 12201,
+      "timeout": 15,
+      "buffer_size": 8192,
+      "enabled": true
+    },
+    {
+      "id": "b4c5d6e7-f8a9-0123-1234-234567890123",
+      "name": "Graylog UDP",
+      "protocol": "udp",
+      "host": "192.168.1.180",
+      "port": 12201,
+      "timeout": 10,
+      "buffer_size": 8192,
+      "enabled": true
+    },
+    {
+      "id": "c5d6e7f8-a9b0-1234-2345-345678901234",
+      "name": "QRadar TCP",
+      "protocol": "tcp",
+      "host": "192.168.1.90",
+      "port": 514,
+      "timeout": 15,
+      "buffer_size": 8192,
+      "enabled": true
+    },
+    {
+      "id": "d6e7f8a9-b0c1-2345-3456-456789012345",
+      "name": "QRadar UDP",
+      "protocol": "udp",
+      "host": "192.168.1.90",
+      "port": 514,
+      "timeout": 10,
+      "buffer_size": 8192,
+      "enabled": true
+    },
+    {
+      "id": "e7f8a9b0-c1d2-3456-4567-567890123456",
+      "name": "SOC分析平台 TCP",
+      "protocol": "tcp",
+      "host": "10.10.0.20",
+      "port": 601,
+      "timeout": 15,
+      "buffer_size": 16384,
+      "enabled": true
+    },
+    {
+      "id": "f8a9b0c1-d2e3-4567-5678-678901234567",
+      "name": "SOC分析平台 UDP",
+      "protocol": "udp",
+      "host": "10.10.0.20",
+      "port": 514,
+      "timeout": 10,
+      "buffer_size": 16384,
+      "enabled": true
+    }
+  ]
+}
